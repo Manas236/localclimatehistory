@@ -1,0 +1,68 @@
+{
+  "version": 9,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "data_scraper.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "database_handler.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "file_exporter.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "utils.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "request_handler.py": {
+      "name": "request_handler.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "requests"
+      ],
+      "failures": 1
+    },
+    "data_parser.py": {
+      "name": "data_parser.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "bs4"
+      ],
+      "failures": 1
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "rate_limiter.py": {
+      "name": "rate_limiter.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [],
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-05-12T14:58:30.870828"
+}
